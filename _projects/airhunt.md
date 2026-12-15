@@ -2,7 +2,7 @@
 layout: page
 title: AirHunt
 description: A real-time aerial object-navigation system that connects VLM semantic reasoning with continuous UAV planning.
-img: /assets/img/publication_preview/preview_airhunt_4x.gif
+img: /assets/img/projects/airhunt/system-overview.png
 image_alt: AirHunt aerial object navigation preview
 importance: 1
 status: IEEE RA-L · Accepted
