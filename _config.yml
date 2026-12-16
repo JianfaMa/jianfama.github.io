@@ -103,8 +103,13 @@ kramdown:
       start_line: 1
 
 # Includes & excludes
-include: ["_pages", "_scripts"]
+include: ["_scripts"]
 exclude:
+  - AGENTS.md
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
   - vendor
 keep_files:
   - CNAME

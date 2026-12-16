@@ -8,7 +8,8 @@ Push to `main` or `master`; GitHub Actions builds the site and deploys `_site` t
 
 ## Main content
 
-- `_pages/about.md` — homepage
+- `index.md` — homepage
+- `projects.md` and `publications.md` — research pages
 - `_projects/` — project pages
 - `_bibliography/papers.bib` — publications
 - `_data/socials.yml` — social links
