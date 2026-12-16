@@ -5,7 +5,9 @@ layout: default
   <article>
     <section class="about-hero" aria-labelledby="about-title">
       <div class="about-hero-content">
-        <p class="about-kicker">{{ page.subtitle }}</p>
+        {% if page.subtitle != blank %}
+          <p class="about-kicker">{{ page.subtitle }}</p>
+        {% endif %}
         <h1 id="about-title" class="about-name">
           {% if site.title == 'blank' %}
             <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
