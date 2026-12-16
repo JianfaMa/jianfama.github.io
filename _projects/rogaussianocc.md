@@ -2,7 +2,7 @@
 layout: page
 title: RoGaussianOCC
 description: Accurate and robust Gaussian occupancy prediction through temporal fusion and perspective supervision.
-img: /assets/img/projects/rogaussianocc/framework.png
+img: /assets/img/publication_preview/preview_rogaussianocc.gif
 image_alt: RoGaussianOCC occupancy prediction preview
 importance: 2
 status: Information Fusion · Under Review
